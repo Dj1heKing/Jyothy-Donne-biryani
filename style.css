@@ -1,0 +1,31 @@
+*{
+    margin: 10px;
+    padding: 4px;
+    background-color:bisque;
+
+}
+
+h1{
+    color: red;
+    text-align: center;
+}
+
+h2{
+    color: green;
+    text-align: center;
+}
+
+body{
+    color: black;
+    text-align: center;
+}
+
+div{
+    color:darkblue;
+    background-color: rgb(10, 20, 23);
+    text-align: left;
+}
+
+img{
+    position: absolute;
+}
